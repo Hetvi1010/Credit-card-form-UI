@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Card Payment UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <div class="left">
+      <div class="card front-card">
+        <div class="front-card-1"></div>
+        <div class="small-circle"></div>
+
+        <div class="card-number">0000 0000 0000 0000</div>
+        <div class="card-footer">
+          <span>JANE APPLESEED</span>
+          <span>00/00</span>
+        </div>
+      </div>
+
+      <div class="card back-card">
+        <div class="back-card-1"></div>
+        <div class="cvc-box">000</div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="form-group">
+        <label>CARDHOLDER NAME</label>
+        <input type="text" placeholder="e.g. Jane Appleseed" />
+      </div>
+
+      <div class="form-group">
+        <label>CARD NUMBER</label>
+        <input type="text" placeholder="e.g. 1234 5678 9123 0000" />
+      </div>
+
+      <div class="row">
+        <div>
+          <label>EXP. DATE (MM/YY)</label>
+          <div class="date">
+            <input type="text" placeholder="MM" />
+            <input type="text" placeholder="YY" />
+          </div>
+        </div>
+
+        <div>
+          <label>CVC</label>
+          <input type="text" placeholder="e.g. 123" />
+        </div>
+      </div>
+
+      <button>Confirm</button>
+    </div>
+  </div>
+</body>
+</html>
